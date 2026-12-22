@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlarmdStax Support</title>
+<style>
+  :root { --bg:#ffffff; --text:#1d1d1f; --muted:#6e6e73; --accent:#7b4fd6; --line:#e5e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111113; --text:#f5f5f7; --muted:#a1a1a6; --accent:#b294ff; --line:#2c2c2e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  ol { padding-left: 22px; }
+  .muted { color: var(--muted); font-size: 15px; }
+  a { color: var(--accent); }
+  .contact { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 24px 0; }
+  footer { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AlarmdStax Support</h1>
+  <p class="muted">Bug to report? Idea to pitch? Wake us up about it.</p>
+
+  <div class="contact">
+    Email <a href="mailto:support@alarmdstax.com?subject=AlarmdStax%20support">support@alarmdstax.com</a>. It helps to include your iPhone model, iOS version, and what you were doing when the problem happened.
+  </div>
+
+  <h2>My alarms don't ring</h2>
+  <ol>
+    <li>Open the iPhone's <strong>Settings</strong>, find <strong>AlarmdStax</strong>, and make sure alarm access is turned on.</li>
+    <li>Open AlarmdStax and check the alarm's bell is on. If a banner says an alarm couldn't be set, tap <strong>Try Again</strong>.</li>
+  </ol>
+
+  <h2>My Apple Watch stays quiet</h2>
+  <p>Open the <strong>Watch</strong> app on your iPhone, go to <strong>Clock</strong>, and turn on <strong>Push Alerts from iPhone</strong>.</p>
+
+  <h2>I traveled to a new time zone</h2>
+  <p>Alarms follow your local time, like the Clock app. After you land, open AlarmdStax once so it can update your alarms for the new time zone.</p>
+
+  <h2>Privacy</h2>
+  <p>AlarmdStax doesn't collect any data. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer class="muted"><a href="./">AlarmdStax</a> · <a href="privacy.html">Privacy</a></footer>
+</main>
+</body>
+</html>
